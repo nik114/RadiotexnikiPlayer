@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">ΡΑΔΙΟΤΕΧΝΙΚΗ</string>
+
+    <!-- Ελληνικά strings -->
+    <string name="dialog_shutter_title">Επιλογή Λειτουργίας Κλείστρου</string>
+    <string name="dialog_cancel">Άκυρο</string>
+    <string name="track_deleted">Το τραγούδι διαγράφηκε</string>
+    <string name="playing_now">Αναπαραγωγή: %s</string>
+    <string name="track_count">Αριθμός τραγουδιών: %d</string>
+    <string name="playlist_empty">Η λίστα αναπαραγωγής είναι κενή</string>
+    <string name="unknown_file">Άγνωστο Αρχείο</string>
+    <string name="dialog_playlist_title">Λίστα Αναπαραγωγής (Παρατεταμένο πάτημα για διαγραφή)</string>
+    <string name="dialog_delete_title">Επιβεβαίωση Διαγραφής</string>
+    <string name="dialog_delete_message">Είστε βέβαιοι ότι θέλετε να διαγράψετε το \"%s\" από τη λίστα αναπαραγωγής;</string>
+    <string name="dialog_delete_confirm">Διαγραφή</string>
+    <string name="permission_required">Απαιτείται άδεια</string>
+    <string name="shutter_action_changed">Κλείστρο: %s</string>
+
+    <!-- Σταθερά για χρόνο -->
+    <string name="time_default">00:00</string>
+
+    <!-- Icons -->
+    <string name="play_icon">▶️</string>
+    <string name="pause_icon">⏸️</string>
+
+    <!-- Shutter Actions -->
+
+    <!-- New Strings -->
+    <string name="app_title">🎵 ΡΑΔΙΟΤΕΧΝΙΚΗ player</string>
+    <string name="add_files">📂 ΠΡΟΣΘΗΚΗ ΑΡΧΕΙΩΝ</string>
+    <string name="no_file_selected">Δεν έχει επιλεγεί αρχείο</string>
+    <string name="shutter_settings">Ρυθμίσεις Shutter</string>
+</resources>
